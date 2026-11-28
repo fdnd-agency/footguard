@@ -334,6 +334,13 @@
         }
     }
 
+    @supports not selector(:popover-open) {
+        .accessibility-widget-trigger,
+        .accessibility-widget-info-container {
+            display: none;
+        }
+    }
+
     :global(:root:has(#font-small:checked)) { --font-size-offset: -1px; }
     :global(:root:has(#font-large:checked)) { --font-size-offset: 3px; }
     :global(:root:has(#font-larger:checked)) { --font-size-offset: 5px; }
