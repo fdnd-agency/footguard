@@ -13,7 +13,7 @@
   p {
     border-radius: var(--radius-sm);
     color: var(--grey-100);
-    
+    width: 3rem;
   }
 
   @container valueCell (min-width: 80px) {
