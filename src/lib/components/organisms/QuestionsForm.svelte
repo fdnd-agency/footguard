@@ -1,6 +1,6 @@
 <script>
   // Components
-  import QuestionFieldset from '$lib/components/form/QuestionFieldset.svelte'
+  import QuestionFieldset from '$lib/components/molecules/QuestionFieldset.svelte'
   import questionIcon from '$lib/assets/svg/round-question-icon.svg'
 
   let { article, questions } = $props()
@@ -18,8 +18,8 @@
     <div class="questions-scroll-container">
       {#each questions as question (question.id)}
         <QuestionFieldset
-          questionId={question.id}
-          questionName={'question-' + question.id}
+          questionNumber={question.index}
+          questionName={'question-' + question.index}
           questionTitle={question.question_title}
         />
       {/each}
