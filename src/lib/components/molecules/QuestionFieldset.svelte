@@ -73,6 +73,7 @@
     color: var(--blue-700);
     cursor: pointer;
     padding: var(--spacing-xs);
+    align-items: center;
   }
 
   .question-label:hover {
