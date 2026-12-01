@@ -4,9 +4,10 @@
 </script>
 
 <fieldset class="form-item">
-  <legend class="question-title h5"
-    ><span class="question-id">{questionNumber} # - </span> {questionTitle}</legend
-  >
+  <legend class="question-title h5">
+    <span class="question-id">{questionNumber} # - </span>
+    {questionTitle}
+  </legend>
 
   <div class="radio-buttons">
     <label class="question-label paragraph">
