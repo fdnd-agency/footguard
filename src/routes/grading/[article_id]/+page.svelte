@@ -1,7 +1,7 @@
 <script>
 	// Components
 	import Heading from "$lib/components/textual/Heading.svelte";
-	import QuestionsForm from "$lib/components/form/QuestionsForm.svelte";
+	import QuestionsForm from "$lib/components/organisms/QuestionsForm.svelte";
 	import PdfCard from "$lib/components/cards/PdfCard.svelte";
   import AccessibilityWidget from "$lib/components/AccessibilityWidget.svelte"
 
