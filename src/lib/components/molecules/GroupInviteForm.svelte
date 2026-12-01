@@ -128,8 +128,8 @@
 
     button {
       padding: var(--spacing-sm) var(--spacing-md);
-      background: var(--blue-500);
-      color: var(--font-color-card);
+      background: light-dark(var(--blue-600), var(--blue-600));
+      color: light-dark(white, var(--grey-100));
       transition: background-color var(--transition-base);
 
       /* Dim the button while the invite is being sent */

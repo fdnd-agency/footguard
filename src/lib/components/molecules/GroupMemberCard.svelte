@@ -5,7 +5,7 @@
    */
 
   // Builds correct app URLs when the site uses a base path (SvelteKit `resolve`).
-  import RemoveMemberButton from './RemoveMemberButton.svelte'
+  import RemoveMemberButton from '../groups/RemoveMemberButton.svelte'
   import { resolve } from '$app/paths'
 
   /**
@@ -121,7 +121,7 @@
       font-size: 1.2rem;
       font-weight: 700;
       line-height: 1.1;
-      color: #3b404c;
+      color: var(--grey-500);
       letter-spacing: 0.01em;
       white-space: nowrap;
     }
@@ -138,7 +138,7 @@
       min-height: 3rem;
       padding: 0 1rem;
       background: var(--background-color-primary);
-      color: #6f7684;
+      color: var(--grey-500);
       font: inherit;
       font-size: 1.2rem;
       font-weight: 700;
