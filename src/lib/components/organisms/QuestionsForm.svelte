@@ -18,8 +18,8 @@
     <div class="questions-scroll-container">
       {#each questions as question (question.id)}
         <QuestionFieldset
-          questionId={question.id}
-          questionName={'question-' + question.id}
+          questionNumber={question.index}
+          questionName={'question-' + question.index}
           questionTitle={question.question_title}
         />
       {/each}
