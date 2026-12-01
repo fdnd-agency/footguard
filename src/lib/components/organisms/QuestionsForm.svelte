@@ -102,11 +102,11 @@
     }
 
     .form-save-button {
-      background-color: var(--blue-600);
+      background-color: var(--blue-400);
     }
 
     .form-submit-button {
-      background-color: var(--green-600);
+      background-color: var(--green-400);
     }
   }
 </style>
