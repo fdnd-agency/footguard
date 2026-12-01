@@ -54,6 +54,7 @@
     background-color: var(--blue-100);
     padding: var(--spacing-xs);
     border-radius: var(--radius-lg);
+    float: left;
   }
 
   textarea {
