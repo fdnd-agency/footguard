@@ -1,6 +1,6 @@
 <script>
   // Components
-  import QuestionFieldset from '$lib/components/form/QuestionFieldset.svelte'
+  import QuestionFieldset from '$lib/components/molecules/QuestionFieldset.svelte'
   import questionIcon from '$lib/assets/svg/round-question-icon.svg'
 
   let { article, questions } = $props()
@@ -102,11 +102,11 @@
     }
 
     .form-save-button {
-      background-color: var(--blue-600);
+      background-color: var(--blue-400);
     }
 
     .form-submit-button {
-      background-color: var(--green-600);
+      background-color: var(--green-400);
     }
   }
 </style>

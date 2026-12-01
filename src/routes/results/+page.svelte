@@ -2,7 +2,7 @@
 
 	// Components
 	import Heading from "$lib/components/textual/Heading.svelte";
-	import QuestionsForm from "$lib/components/form/QuestionsForm.svelte";
+	import QuestionsForm from "$lib/components/organisms/QuestionsForm.svelte";
 	import CompareGradingTable from "$lib/components/organisms/CompareGradingTable.svelte";
 
 	// Dynamic data variables
