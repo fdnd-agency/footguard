@@ -32,106 +32,100 @@
 </fieldset>
 
 <style>
-   fieldset {
-        border: none;
-        padding: 0;
-        margin: 0;
+  fieldset {
+    border: none;
+    padding: 0;
+    margin: 0;
 
-        display: flex;
-        flex-direction: column;
-        gap: 1rem;
-		background-color: var(--grey-100);
-        padding: 1rem;
-        border-radius: 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    background-color: var(--grey-100);
+    padding: 1rem;
+    border-radius: 1rem;
 
-         h3 .question-id {
-        color: var(--grey-700);
+    h3 .question-id {
+      color: var(--grey-700);
     }
-    }
+  }
 
-    /* for hiding legend */
-    .visually-hidden {
-        position: absolute;
-        left: -9999em;
-    }
+  .question-title {
+    color: var(--blue-700);
+    font-weight: 400;
+    background-color: var(--blue-100);
+    padding: 0.6rem;
+    border-radius: 1rem;
+  }
 
-    .question-title {
-        color: var(--blue-700);
-        font-weight: 400;
-        background-color: var(--blue-100);
-        padding: 0.6rem;
-        border-radius: 1rem;
-    }
+  textarea {
+    resize: none;
+    border-radius: 1rem;
+    padding: 0.6rem;
+    border: 1.5px solid var(--blue-300);
+    margin-top: 0.5rem;
+  }
 
-    textarea {
-        resize: none;
-        border-radius: 1rem;
-        padding: 0.6rem;
-        border: 1.5px solid var(--blue-300);
-        margin-top: 0.5rem;
-    }
+  .question-label {
+    display: flex;
+    flex-direction: row;
+    gap: 0.5rem;
+    color: var(--blue-700);
+    cursor: pointer;
+    padding-left: 0.5rem;
+    padding: 0.5rem;
+  }
 
-    .question-label {
-        display: flex;
-        flex-direction: row;
-        gap: 0.5rem;
-        color: var(--blue-700);
-        cursor: pointer;
-        padding-left: 0.5rem;
-        padding: 0.5rem;
-    }
+  .question-label:hover {
+    color: var(--main-text-color-light);
+    border-radius: 1rem;
+    background-color: var(--grey-200);
+    padding: 0.5rem;
+  }
 
-    .question-label:hover {
-        color: var(--main-text-color-light);
-        border-radius: 1rem;
-        background-color: var(--grey-200);
-        padding: 0.5rem;
-    }
+  .radio-buttons {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 0.5rem;
+    background-color: var(--blue-100);
+    padding: 0.5rem;
+    border-radius: 1rem;
+  }
 
-    .radio-buttons {
-        display: flex;
-        flex-direction: column;
-        justify-content: center;
-        gap: 0.5rem;
-        background-color: var(--blue-100);
-        padding: 0.5rem;
-        border-radius: 1rem;
-    }
+  .radio-buttons input[type='radio'] {
+    accent-color: var(--orange-700);
+    height: 15px;
+    width: 15px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+  }
 
-    .radio-buttons input[type="radio"] {
-        accent-color: var(--orange-700);
-        height: 15px;
-        width: 15px;
-        display: flex;
-        flex-direction: row;
-        justify-content: center;
-    }
+  .radio-buttons label:has(input[type='radio']:checked) {
+    color: var(--main-text-color-light);
+    border-radius: 1rem;
+    background-color: var(--orange-400);
+    padding: 0.5rem;
+  }
 
-    .radio-buttons label:has(input[type="radio"]:checked) {
-        color: var(--main-text-color-light);
-        border-radius: 1rem;
-        background-color: var(--orange-400);
-        padding: 0.5rem;
-    }
+  details textarea {
+    width: 100%;
+  }
 
-     details textarea {
-        width: 100%;
-    }
+  details > summary {
+    list-style: none;
+    cursor: pointer;
+    color: var(--blue-700);
+  }
 
-    details > summary {
-        list-style: none;
-        cursor: pointer;
-        color: var(--blue-700);
-    }
+  details summary {
+    padding: 0.6rem;
+    background-color: var(--orange-100);
+    border-radius: 1rem;
 
-    details summary {
-        padding: 0.6rem;
-        background-color: var(--orange-100);
-        border-radius: 1rem;
-
-        &:hover {
-            background-color: var(--orange-400);
-            color: var(--main-text-color-light);
-        }
+    &:hover {
+      background-color: var(--orange-400);
+      color: var(--main-text-color-light);
     }
+  }
 </style>
