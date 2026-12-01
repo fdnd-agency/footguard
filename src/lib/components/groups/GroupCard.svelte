@@ -3,8 +3,8 @@
 <script>
   import DetailsUpIcon from "$lib/assets/svg/DetailsUpIcon.svelte";
   import GroupCardHeader from "$lib/components/groups/GroupCardHeader.svelte";
-  import GroupInviteForm from "$lib/components/groups/GroupInviteForm.svelte";
-  import GroupMemberCard from "$lib/components/groups/GroupMemberCard.svelte";
+  import GroupInviteForm from "$lib/components/molecules/GroupInviteForm.svelte";
+  import GroupMemberCard from "$lib/components/molecules/GroupMemberCard.svelte";
   import SwitchSidesButton from "$lib/components/groups/SwitchSidesButton.svelte";
   import GroupCardMenu from "$lib/components/groups/GroupCardMenu.svelte";
   import previewAvatarFallback from "$lib/assets/img/profile-avatar.webp";
