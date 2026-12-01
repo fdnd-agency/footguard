@@ -1,34 +1,34 @@
 <script>
-    // custom variables for reuse
-    const { questionId, questionName, questionTitle } = $props()
-    
+  // custom variables for reuse
+  const { questionNumber, questionName, questionTitle } = $props()
 </script>
 
 <fieldset class="form-item">
-    <legend class="visually-hidden"><span class="question-id">{questionId} # - </span> {questionTitle}</legend>
-    <h3 class="question-title h5"><span class="question-id">{questionId} # - </span> {questionTitle}</h3>
+  <legend class="question-title h5"
+    ><span class="question-id">{questionNumber} # - </span> {questionTitle}</legend
+  >
 
-    <div class="radio-buttons">
-        <label  class="question-label paragraph">
-            <input type="radio" name={questionName} value="Yes" required>
-            Yes (+)
-        </label>
+  <div class="radio-buttons">
+    <label class="question-label paragraph">
+      <input type="radio" name={questionName} value="Yes" required />
+      Yes (+)
+    </label>
 
-        <label class="question-label paragraph">
-            <input type="radio" name={questionName} value="No">
-            No (-)
-        </label>
+    <label class="question-label paragraph">
+      <input type="radio" name={questionName} value="No" />
+      No (-)
+    </label>
 
-        <label  class="question-label paragraph">
-            <input type="radio" name={questionName} value="Unclear">
-            Unclear (?)
-        </label>
-    </div>
+    <label class="question-label paragraph">
+      <input type="radio" name={questionName} value="Unclear" />
+      Unclear (?)
+    </label>
+  </div>
 
-    <details>
-        <summary class="paragraph">Add a note...</summary>
-            <textarea class="paragraph" rows="3" cols="10" placeholder="Notes..."></textarea>
-    </details>
+  <details>
+    <summary class="paragraph">Add a note...</summary>
+    <textarea class="paragraph" rows="3" cols="10" placeholder="Notes..."></textarea>
+  </details>
 </fieldset>
 
 <style>
