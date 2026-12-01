@@ -1,6 +1,6 @@
 <script>
   // Components
-  import QuestionFieldset from '$lib/components/form/QuestionFieldset.svelte'
+  import QuestionFieldset from '$lib/components/molecules/QuestionFieldset.svelte'
   import questionIcon from '$lib/assets/svg/round-question-icon.svg'
 
   let { article, questions } = $props()
