@@ -36,15 +36,14 @@
     border: none;
     padding: 0;
     margin: 0;
-
     display: flex;
     flex-direction: column;
-    gap: 1rem;
+    gap: var(--spacing-md);
     background-color: var(--grey-100);
-    padding: 1rem;
-    border-radius: 1rem;
+    padding: var(--spacing-md);
+    border-radius: var(--radius-lg);
 
-    h3 .question-id {
+    .question-id {
       color: var(--grey-700);
     }
   }
@@ -53,43 +52,42 @@
     color: var(--blue-700);
     font-weight: 400;
     background-color: var(--blue-100);
-    padding: 0.6rem;
-    border-radius: 1rem;
+    padding: var(--spacing-xs);
+    border-radius: var(--radius-lg);
   }
 
   textarea {
     resize: none;
-    border-radius: 1rem;
-    padding: 0.6rem;
+    border-radius: var(--radius-lg);
+    padding: var(--spacing-xs);
     border: 1.5px solid var(--blue-300);
-    margin-top: 0.5rem;
+    margin-top: var(--spacing-xs);
   }
 
   .question-label {
     display: flex;
     flex-direction: row;
-    gap: 0.5rem;
+    gap: var(--spacing-xs);
     color: var(--blue-700);
     cursor: pointer;
-    padding-left: 0.5rem;
-    padding: 0.5rem;
+    padding: var(--spacing-xs);
   }
 
   .question-label:hover {
     color: var(--main-text-color-light);
-    border-radius: 1rem;
+    border-radius: var(--radius-lg);
     background-color: var(--grey-200);
-    padding: 0.5rem;
+    padding: var(--spacing-xs);
   }
 
   .radio-buttons {
     display: flex;
     flex-direction: column;
     justify-content: center;
-    gap: 0.5rem;
+    gap: var(--spacing-xs);
     background-color: var(--blue-100);
-    padding: 0.5rem;
-    border-radius: 1rem;
+    padding: var(--spacing-xs);
+    border-radius: var(--radius-lg);
   }
 
   .radio-buttons input[type='radio'] {
@@ -103,9 +101,9 @@
 
   .radio-buttons label:has(input[type='radio']:checked) {
     color: var(--main-text-color-light);
-    border-radius: 1rem;
+    border-radius: var(--radius-lg);
     background-color: var(--orange-400);
-    padding: 0.5rem;
+    padding: var(--spacing-xs);
   }
 
   details textarea {
@@ -119,9 +117,9 @@
   }
 
   details summary {
-    padding: 0.6rem;
+    padding: var(--spacing-xs);
     background-color: var(--orange-100);
-    border-radius: 1rem;
+    border-radius: var(--radius-lg);
 
     &:hover {
       background-color: var(--orange-400);
