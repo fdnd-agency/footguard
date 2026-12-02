@@ -71,6 +71,8 @@
   }
 
   .card-footer {
+    display: grid;
+    place-content: center;
     padding: 1.5rem;
     border-top: 1px solid var(--grey-200);
     margin-top: auto;
