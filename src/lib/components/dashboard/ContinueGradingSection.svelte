@@ -1,4 +1,5 @@
 <script>
+  import { resolve } from "$app/paths"
   import GradingCard from "$lib/components/cards/GradingCard.svelte";
   import EmptyStateIcon from "$lib/assets/svg/EmptyStateIcon.svelte";
 

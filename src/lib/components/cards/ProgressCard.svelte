@@ -1,4 +1,5 @@
 <script>
+  import { resolve } from "$app/paths"
   import CircleGraph from "$lib/components/charts/CircleGraph.svelte";
 
   export let articles = [];
