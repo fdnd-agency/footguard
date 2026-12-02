@@ -1,6 +1,6 @@
 <script>
+  import { resolve } from "$app/paths"
   import CircleGraph from "$lib/components/charts/CircleGraph.svelte";
-  import Button from "$lib/components/buttons/Button.svelte";
 
   export let articles = [];
 </script>
@@ -16,13 +16,7 @@
   </div>
 
   <footer class="card-footer">
-    <Button
-      variant="primary"
-      size="medium"
-      on:click={() => (window.location.href = "/grading")}
-    >
-      View detailed breakdown
-    </Button>
+    <a href={resolve("/grading")} class="button button-primary button-medium">View detailed breakdown</a>
   </footer>
 </article>
 
@@ -77,6 +71,8 @@
   }
 
   .card-footer {
+    display: grid;
+    place-content: center;
     padding: 1.5rem;
     border-top: 1px solid var(--grey-200);
     margin-top: auto;
