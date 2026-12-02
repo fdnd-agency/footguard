@@ -6,7 +6,7 @@
   // Components - Alle UI logica zit in deze componenten
   import DashboardHeader from "$lib/components/dashboard/DashboardHeader.svelte";
   import StatsSection from "$lib/components/dashboard/StatsSection.svelte";
-  import ContinueGradingSection from "$lib/components/dashboard/ContinueGradingSection.svelte";
+  import ContinueGradingSection from "$lib/components/organisms/ContinueGradingSection.svelte";
   import BottomSection from "$lib/components/dashboard/BottomSection.svelte";
   import Footer from "$lib/components/layout/Footer.svelte";
   import CustomCursor from "$lib/components/CustomCursor.svelte";

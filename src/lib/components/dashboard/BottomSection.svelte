@@ -1,5 +1,5 @@
 <script>
-  import ProgressCard from "$lib/components/cards/ProgressCard.svelte";
+  import ProgressCard from "$lib/components/organisms/ProgressCard.svelte";
   import ComparisonCard from "$lib/components/cards/ComparisonCard.svelte";
 
   export let articles = [];
