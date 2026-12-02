@@ -1,6 +1,5 @@
 <script>
   import CircleGraph from "$lib/components/charts/CircleGraph.svelte";
-  import Button from "$lib/components/buttons/Button.svelte";
 
   export let articles = [];
 </script>

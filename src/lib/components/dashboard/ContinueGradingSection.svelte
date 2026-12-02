@@ -1,6 +1,5 @@
 <script>
   import GradingCard from "$lib/components/cards/GradingCard.svelte";
-  import Button from "$lib/components/buttons/Button.svelte";
   import EmptyStateIcon from "$lib/assets/svg/EmptyStateIcon.svelte";
 
   export let articles = [];
