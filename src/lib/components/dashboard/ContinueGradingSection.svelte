@@ -57,7 +57,7 @@
               research paper{continueGradingItems.length - 3 === 1 ? "" : "s"} to
               continue.
             </p>
-            <a href="/grading" class="button button-primary button-medium">Start grading</a>
+            <a href={resolve("/grading")} class="button button-primary button-medium">Start grading</a>
           </div>
         </article>
       {/if}
@@ -67,7 +67,7 @@
       <EmptyStateIcon class="empty-icon" />
       <h3 class="empty-title">All caught up!</h3>
       <p class="empty-text">You have no papers in progress at the moment.</p>
-      <a href="/grading" class="button button-primary button-medium">Start grading</a>
+      <a href={resolve("/grading")} class="button button-primary button-medium">Start grading</a>
     </div>
   {/if}
 </section>

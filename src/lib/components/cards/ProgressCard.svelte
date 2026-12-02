@@ -16,7 +16,7 @@
   </div>
 
   <footer class="card-footer">
-    <a href="/grading" class="button button-primary button-medium">View detailed breakdown</a>
+    <a href={resolve("/grading")} class="button button-primary button-medium">View detailed breakdown</a>
   </footer>
 </article>
 
