@@ -16,13 +16,7 @@
   </div>
 
   <footer class="card-footer">
-    <Button
-      variant="primary"
-      size="medium"
-      on:click={() => (window.location.href = "/grading")}
-    >
-      View detailed breakdown
-    </Button>
+    <a href="/grading" class="button button-primary button-medium">View detailed breakdown</a>
   </footer>
 </article>
 
