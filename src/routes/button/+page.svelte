@@ -10,5 +10,13 @@
     }
   )
 </script>
+
 <section class="main-container-checklist">
+    <button
+      bind:this={button}
+      style="transform: translate({coords.current.x}px, {coords.current.y}px);"
+      class="button button-primary"
+    >
+      Hover
+    </button>
 </section>
