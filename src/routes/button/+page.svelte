@@ -28,6 +28,11 @@
 
     coords.target = { x: distanceX, y: distanceY }
   }
+
+  function handleMouseLeave() {
+    // Snap back to original position
+    coords.target = { x: 0, y: 0 }
+  }
 </script>
 
 <section class="main-container-checklist">
