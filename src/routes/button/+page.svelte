@@ -20,3 +20,20 @@
       Hover
     </button>
 </section>
+
+<style>
+  section {
+    display: flex;
+    justify-content: center;
+    align-content: center;
+    height: 100%;
+    align-items: center;
+      button {
+        font-size: 5rem;
+        box-sizing: border-box;
+        font-weight: 900;
+        /* we hebben geen transition transform nodig omdat spring dat hoort te doen */
+      }
+    }
+  }
+</style>
