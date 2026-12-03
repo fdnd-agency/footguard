@@ -9,6 +9,25 @@
       damping: 0.4
     }
   )
+
+  // note: script is gemaakt met hulp van ai
+  // we binden deze button aan onze button voor de spring animation
+  let button
+
+  function handleMouseMove(e) {
+    if (!button) return
+
+    const rect = button.getBoundingClientRect()
+    // Calculate center of the button
+    const centerX = rect.left + rect.width / 2
+    const centerY = rect.top + rect.height / 2
+
+    // Calculate distance from mouse to center (adjust 0.4 to change pull strength)
+    const distanceX = (e.clientX - centerX) * 0.4
+    const distanceY = (e.clientY - centerY) * 0.4
+
+    coords.target = { x: distanceX, y: distanceY }
+  }
 </script>
 
 <section class="main-container-checklist">
