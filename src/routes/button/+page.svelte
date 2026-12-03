@@ -36,6 +36,13 @@
 </script>
 
 <section class="main-container-checklist">
+  <!-- role is zodat je geen error krijgt -->
+  <div
+    class="magnetic-area"
+    role="presentation"
+    onmousemove={handleMouseMove}
+    onmouseleave={handleMouseLeave}
+  >
     <button
       bind:this={button}
       style="transform: translate({coords.current.x}px, {coords.current.y}px);"
@@ -43,6 +50,7 @@
     >
       Hover
     </button>
+  </div>
 </section>
 
 <style>
@@ -52,6 +60,11 @@
     align-content: center;
     height: 100%;
     align-items: center;
+
+    .magnetic-area {
+      display: inline-block;
+      padding: 10em; /* hover zone waar de knop naar toe gaat */
+
       button {
         font-size: 5rem;
         box-sizing: border-box;
