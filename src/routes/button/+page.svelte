@@ -46,7 +46,6 @@
     <button
       bind:this={button}
       style="transform: translate({coords.current.x}px, {coords.current.y}px);"
-      class="button button-primary"
     >
       Hover
     </button>
@@ -65,10 +64,21 @@
       display: inline-block;
       padding: 10em; /* hover zone waar de knop naar toe gaat */
 
+      &:hover {
+        button {
+          background: rgb(154, 0, 0);
+          color: black;
+          transition: 0.1s ease-in;
+        }
+      }
+
       button {
+        background: rgb(19, 65, 117);
         font-size: 5rem;
+        padding: 0.25em 0.5em;
         box-sizing: border-box;
         font-weight: 900;
+        border-radius: none;
         /* we hebben geen transition transform nodig omdat spring dat hoort te doen */
       }
     }
