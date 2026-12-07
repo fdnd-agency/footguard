@@ -1,7 +1,7 @@
 <script>
   import { goto } from '$app/navigation'
   import { resolve } from '$app/paths'
-  import GroupAboutBanner from '$lib/components/groups/GroupAboutBanner.svelte'
+  import GroupAboutBanner from '$lib/components/atoms/GroupAboutBanner.svelte'
   import GroupCard from '$lib/components/groups/GroupCard.svelte'
   import GroupFilter from '$lib/components/groupFilter/GroupFilter.svelte'
   import AddGroupButton from '$lib/components/groups/AddGroupButton.svelte'

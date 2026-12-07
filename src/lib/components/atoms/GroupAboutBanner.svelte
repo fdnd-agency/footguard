@@ -15,7 +15,7 @@
     padding: var(--spacing-md);
     border-radius: var(--radius-md);
     background: var(--blue-500);
-    color: var(--font-color-card);
+    color: light-dark(white, var(--grey-100));
     container-type: inline-size;
     container-name: group-about-banner;
   }
@@ -43,7 +43,7 @@
     line-height: 1;
     border-radius: var(--radius-full);
     background: hsla(0, 0%, 100%, 0.2);
-    color: var(--font-color-card);
+    color: light-dark(white, var(--grey-100));
     cursor: pointer;
     list-style: none;
   }

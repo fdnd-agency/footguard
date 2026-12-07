@@ -91,7 +91,7 @@
 
     .form-submit-button,
     .form-save-button {
-      color: var(--font-color-card);
+      color: var(--grey-50);
       padding: 0.5rem;
       border-radius: 1rem;
       width: fit-content;
@@ -102,11 +102,11 @@
     }
 
     .form-save-button {
-      background-color: var(--blue-600);
+      background-color: light-dark(var(--blue-600), var(--blue-400));
     }
 
     .form-submit-button {
-      background-color: var(--green-600);
+      background-color: light-dark(var(--green-600), var(--green-400));
     }
   }
 </style>
