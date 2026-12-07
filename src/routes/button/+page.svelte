@@ -6,7 +6,7 @@
     { x: 0, y: 0 },
     {
       stiffness: 0.15,
-      damping: 0.4
+      damping: 0.2
     }
   )
 
