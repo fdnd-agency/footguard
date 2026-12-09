@@ -97,7 +97,7 @@
             <strong>Grayscale</strong>
         </legend>
         <label class="accessibility-widget-switch">
-            <input type="checkbox">
+            <input type="checkbox" name="grayscale" id="grayscale">
             <span class="accessibility-widget-switch-slider"></span>
         </label>
     </fieldset>
