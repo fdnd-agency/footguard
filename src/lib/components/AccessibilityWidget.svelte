@@ -344,4 +344,7 @@
     :global(:root:has(#font-small:checked)) { --font-size-offset: -1px; }
     :global(:root:has(#font-large:checked)) { --font-size-offset: 3px; }
     :global(:root:has(#font-larger:checked)) { --font-size-offset: 5px; }
+    :global(:root:has(#grayscale:checked)) {
+        filter: grayscale(1);
+    }
 </style>
