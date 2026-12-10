@@ -4,6 +4,7 @@
     onMount(() => {
         const fontSizeButtons = document.querySelectorAll('input[name="font-size"]')
         const savedFontSize = localStorage.getItem('font-size')
+        const grayscale = document.querySelector('#grayscale')
 
         fontSizeButtons.forEach(button => {
             if (button.id === savedFontSize) {
@@ -13,6 +14,17 @@
             button.addEventListener('change', () => {
                 localStorage.setItem('font-size', button.id)
             })
+        })
+
+        grayscale.checked = localStorage.getItem('grayscale') === 'true'
+
+        grayscale.addEventListener('change', () => {
+            localStorage.setItem('grayscale', grayscale.checked)
+        })
+
+        document.querySelector('#accessibility-widget').addEventListener('reset', () => {
+            localStorage.removeItem('font-size')
+            localStorage.removeItem('grayscale')
         })
     })
 </script>
