@@ -57,7 +57,7 @@
                 <input type="radio" name="font-size" id="font-large">
                 <label for="font-large">Large</label>
 
-                <input type="radio" name="font-size" id="font-larger" >
+                <input type="radio" name="font-size" id="font-larger">
                 <label for="font-larger">Larger</label>
             </div>
         </fieldset>
@@ -77,7 +77,7 @@
                 <input type="radio" name="line-height" id="line-large">
                 <label for="line-large">Large</label>
 
-                <input type="radio" name="line-height" id="line-larger" >
+                <input type="radio" name="line-height" id="line-larger">
                 <label for="line-larger">Larger</label>
             </div>
         </fieldset>
@@ -97,7 +97,7 @@
                 <input type="radio" name="letter-spacing" id="lett-spacing-large">
                 <label for="lett-spacing-large">Large</label>
 
-                <input type="radio" name="letter-spacing" id="lett-spacing-larger" >
+                <input type="radio" name="letter-spacing" id="lett-spacing-larger">
                 <label for="lett-spacing-larger">Larger</label>
             </div>
         </fieldset>
