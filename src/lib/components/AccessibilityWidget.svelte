@@ -4,6 +4,7 @@
     onMount(() => {
         const fontSizeButtons = document.querySelectorAll('input[name="font-size"]')
         const savedFontSize = localStorage.getItem('font-size')
+        const grayscale = document.querySelector('#grayscale')
 
         fontSizeButtons.forEach(button => {
             if (button.id === savedFontSize) {
@@ -13,6 +14,17 @@
             button.addEventListener('change', () => {
                 localStorage.setItem('font-size', button.id)
             })
+        })
+
+        grayscale.checked = localStorage.getItem('grayscale') === 'true'
+
+        grayscale.addEventListener('change', () => {
+            localStorage.setItem('grayscale', grayscale.checked)
+        })
+
+        document.querySelector('#accessibility-widget').addEventListener('reset', () => {
+            localStorage.removeItem('font-size')
+            localStorage.removeItem('grayscale')
         })
     })
 </script>
@@ -45,7 +57,7 @@
                 <input type="radio" name="font-size" id="font-large">
                 <label for="font-large">Large</label>
 
-                <input type="radio" name="font-size" id="font-larger" >
+                <input type="radio" name="font-size" id="font-larger">
                 <label for="font-larger">Larger</label>
             </div>
         </fieldset>
@@ -65,7 +77,7 @@
                 <input type="radio" name="line-height" id="line-large">
                 <label for="line-large">Large</label>
 
-                <input type="radio" name="line-height" id="line-larger" >
+                <input type="radio" name="line-height" id="line-larger">
                 <label for="line-larger">Larger</label>
             </div>
         </fieldset>
@@ -85,7 +97,7 @@
                 <input type="radio" name="letter-spacing" id="lett-spacing-large">
                 <label for="lett-spacing-large">Large</label>
 
-                <input type="radio" name="letter-spacing" id="lett-spacing-larger" >
+                <input type="radio" name="letter-spacing" id="lett-spacing-larger">
                 <label for="lett-spacing-larger">Larger</label>
             </div>
         </fieldset>
@@ -97,7 +109,7 @@
             <strong>Grayscale</strong>
         </legend>
         <label class="accessibility-widget-switch">
-            <input type="checkbox">
+            <input type="checkbox" name="grayscale" id="grayscale">
             <span class="accessibility-widget-switch-slider"></span>
         </label>
     </fieldset>
@@ -344,4 +356,7 @@
     :global(:root:has(#font-small:checked)) { --font-size-offset: -1px; }
     :global(:root:has(#font-large:checked)) { --font-size-offset: 3px; }
     :global(:root:has(#font-larger:checked)) { --font-size-offset: 5px; }
+    :global(:root:has(#grayscale:checked)) {
+        filter: grayscale(1);
+    }
 </style>
