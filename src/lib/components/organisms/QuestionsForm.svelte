@@ -28,6 +28,7 @@
     <div class="buttons-container">
       <button class="form-save-button paragraph" type="button">Save</button>
       <button class="form-submit-button paragraph" type="submit">Submit</button>
+      <button class="form-submit-button paragraph" type="button" onclick={handleSubmit}>Submit</button>
     </div>
   </form>
 </article>
