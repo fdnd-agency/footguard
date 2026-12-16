@@ -7,7 +7,7 @@
 </script>
 
 <article class="questions-container">
-  <!-- <h2 class="h3"><span class="">{article.id} # - </span> {article.title}</h2> -->
+  <h2 class="h3"><span class="">{article.id} # - </span> {article.title}</h2>
 
   <figure class="anwsered-questions-count-container">
     <img src={questionIcon} alt="" height="25" width="25" />
