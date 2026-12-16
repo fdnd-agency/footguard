@@ -182,7 +182,7 @@
       inset: anchor(inside);
       z-index: -1;
       background: var(--blue-200);
-      border-radius: 100px;
+      border-radius: var(--radius-full);
       pointer-events: none;
 
       @media (prefers-reduced-motion: no-preference) {
@@ -216,7 +216,7 @@
     color: var(--main-svg-icon-color);
     font-weight: 500;
     padding: 10px 25px;
-    border-radius: 100px;
+    border-radius: var(--radius-full);
 
     &:hover {
       background: var(--red-100, #fee2e2);
