@@ -170,7 +170,7 @@
   a:hover,
   a.active {
     background: var(--blue-200);
-    color: var(--blue-600);
+    color: var(--blue-800);
   }
 
   @supports (position-anchor: --link) and (inset: anchor(inside)) and
