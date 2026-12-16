@@ -122,4 +122,72 @@
       background-color: light-dark(var(--green-600), var(--green-400));
     }
   }
+
+  .success-overlay {
+      position: fixed;
+      inset: 0;
+      display: grid;
+      place-items: center;
+      background: hsla(213, 12%, 15%, 0.4);
+      z-index: 100;
+    }
+
+    .success-popup {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 1rem;
+      text-align: center;
+      width: min(90vw, 380px);
+      aspect-ratio: 1;
+      padding: 1.5rem;
+      background: var(--background-color-primary);
+      border-radius: 1rem;
+      box-shadow: 0 0.5rem 2rem hsla(213, 12%, 15%, 0.25);
+    }
+
+    .success-check {
+      color: light-dark(var(--green-600), var(--green-400));
+    }
+
+    .success-note {
+      color: var(--grey-500);
+    }
+
+    .check-mark,
+    .check-circle {
+      stroke-dasharray: 1;
+      stroke-dashoffset: 1;
+      opacity: 0;
+    }
+
+    .check-mark {
+      animation: draw 0.4s ease-out 0.2s forwards;
+    }
+
+    .check-circle {
+      transform: rotate(-90deg);
+      transform-origin: 12px 12px;
+      animation: draw 0.7s ease-in-out 0.6s forwards;
+    }
+
+    @keyframes draw {
+      from {
+        opacity: 1;
+        stroke-dashoffset: 1;
+      }
+      to {
+        opacity: 1;
+        stroke-dashoffset: 0;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .check-mark,
+      .check-circle {
+        animation-duration: 0.01s;
+        animation-delay: 0s;
+      }
+    }
 </style>
