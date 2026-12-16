@@ -33,6 +33,18 @@
   </form>
 </article>
 
+{#if showSuccess}
+  <div class="success-overlay" transition:fade={{ duration: 200 }}>
+    <section class="success-popup" role="status" transition:scale={{ start: 0.9, duration: 250 }}>
+      <svg class="success-check" viewBox="0 0 24 24" width="96" height="96" aria-hidden="true"><path class="check-mark" d="M7.5 12.5l3 3L16.5 9" pathLength="1" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle class="check-circle" cx="12" cy="12" r="10" pathLength="1" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+      </svg>
+      <h3>Submitted successfully!</h3>
+      <p class="paragraph success-note">This message will disappear automatically after 5 seconds. You don't have to do anything.</p>
+    </section>
+  </div>
+{/if}
+
 <style>
   .questions-container {
     height: min(75vh, 800px);
