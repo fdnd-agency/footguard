@@ -1,5 +1,5 @@
 // Navbar
-export { default as Navbar } from './components/layout/Navbar.svelte'
+export { default as Navbar } from './components/molecules/Navbar.svelte'
 export { default as MobileNav } from './components/layout/MobileNav.svelte'
 
 // Navbar svelte icons
