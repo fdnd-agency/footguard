@@ -7,6 +7,9 @@
 
   import { onDestroy } from 'svelte'
   import { scale, fade } from 'svelte/transition'
+
+  let showSuccess = $state(false)
+  let timeout
 </script>
 
 <article class="questions-container">
