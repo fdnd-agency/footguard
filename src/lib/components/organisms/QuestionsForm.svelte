@@ -4,6 +4,9 @@
   import questionIcon from '$lib/assets/svg/round-question-icon.svg'
 
   let { article, questions } = $props()
+
+  import { onDestroy } from 'svelte'
+  import { scale, fade } from 'svelte/transition'
 </script>
 
 <article class="questions-container">
