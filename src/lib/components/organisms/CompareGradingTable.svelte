@@ -6,7 +6,14 @@
     import GradingValue from "../atoms/GradingValue.svelte";
 
     let { questions } = $props();
+    let hash = $state("");
+
+    $effect(() => {
+        hash = location.hash || "#question-1";
+    });
 </script>
+
+<svelte:window onhashchange={() => (hash = location.hash)} />
 
 <div class="assessment-table-container">
 <table class="assessment-table">
@@ -24,10 +31,13 @@
   </thead>
 
   <tbody>
-    {#each questions as question (question.id)}
-      <tr>
+    {#each questions as question, index (question.id)}
+      <tr class:active={hash === `#question-${index + 1}`}>
         <td class="question-cell">
-          <QuestionCard questionIcon={minus} questionNumber={question.id}/>
+          <a href="#question-{index + 1}">
+            <span class="visually-hidden">Go to question</span>
+            <QuestionCard questionIcon={minus} questionNumber={index + 1}/>
+          </a>
         </td>
 
         <td class="assessor-cell paragraph">
@@ -109,5 +119,9 @@
 
     tbody tr:nth-child(even) {
         background-color: var(--grey-100);
+    }
+
+    tbody tr.active {
+        background-color: var(--blue-100);
     }
 </style>
