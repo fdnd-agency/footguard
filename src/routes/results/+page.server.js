@@ -5,7 +5,7 @@ export async function load({ fetch }) {
   let detailsInfo = detailsData.data
 
   const questionResponse = await fetch(
-    'https://fdnd-agency.directus.app/items/footguard_checklists'
+    'https://fdnd-agency.directus.app/items/footguard_checklists?sort=index'
   )
   const questionData = await questionResponse.json()
 
