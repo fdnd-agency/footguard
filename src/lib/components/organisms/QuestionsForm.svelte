@@ -67,10 +67,10 @@
     height: min(75vh, 800px);
     display: flex;
     flex-direction: column;
-    gap: 1rem;
+    gap: var(--spacing-md);
     background: var(--background-color-primary);
-    padding: 1rem;
-    border-radius: 1rem;
+    padding: var(--spacing-md);
+    border-radius: var(--radius-lg);
     box-shadow:
       0 0.25rem 0.75rem hsla(213, 12%, 15%, 0.12),
       0 0.125rem 0.25rem hsla(213, 12%, 15%, 0.08);
@@ -87,7 +87,7 @@
   .anwsered-questions-count-container {
     display: flex;
     align-items: center;
-    gap: 0.5rem;
+    gap: var(--spacing-xs);
 
     span {
       font-weight: 700;
@@ -97,7 +97,7 @@
   .questions-form {
     display: flex;
     flex-direction: column;
-    gap: 1rem;
+    gap: var(--spacing-md);
     overflow: hidden;
     flex: 1;
     min-height: 0;
@@ -105,7 +105,7 @@
     .questions-scroll-container {
       flex: 1;
       overflow-y: auto;
-      gap: 1rem;
+      gap: var(--spacing-md);
       display: flex;
       flex-direction: column;
       min-height: 0;
@@ -115,15 +115,15 @@
   .buttons-container {
     display: flex;
     justify-content: flex-end;
-    gap: 1rem;
+    gap: var(--spacing-md);
     padding: 0.1rem;
     flex-shrink: 0;
 
     .form-submit-button,
     .form-save-button {
       color: var(--grey-50);
-      padding: 0.5rem;
-      border-radius: 1rem;
+      padding: var(--spacing-xs);
+      border-radius: var(--radius-lg);
       width: fit-content;
       white-space: nowrap;
       font-size: clamp(16px, 1.5vw, 18px);
@@ -154,13 +154,13 @@
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      gap: 1rem;
+      gap: var(--spacing-md);
       text-align: center;
       width: min(90vw, 380px);
       aspect-ratio: 1;
-      padding: 1.5rem;
+      padding: var(--spacing-lg);
       background: var(--background-color-primary);
-      border-radius: 1rem;
+      border-radius: var(--radius-lg);
       box-shadow: 0 0.5rem 2rem hsla(213, 12%, 15%, 0.25);
     }
 
