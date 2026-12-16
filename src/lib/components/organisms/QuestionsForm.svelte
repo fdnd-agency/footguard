@@ -10,6 +10,17 @@
 
   let showSuccess = $state(false)
   let timeout
+
+  function handleSubmit() {
+    showSuccess = true
+
+    clearTimeout(timeout)
+    timeout = setTimeout(() => {
+      showSuccess = false
+    }, 5000)
+  }
+
+  onDestroy(() => clearTimeout(timeout))
 </script>
 
 <article class="questions-container">
