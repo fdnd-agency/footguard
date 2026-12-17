@@ -34,7 +34,6 @@
 
 <style>
   .questions-container {
-    height: min(75vh, 800px);
     display: flex;
     flex-direction: column;
     gap: 1rem;
